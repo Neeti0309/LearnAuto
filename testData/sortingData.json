@@ -1,0 +1,4 @@
+[
+    { "scenario": "price low to high", "option": "lohi", "direction": "asc" },
+    { "scenario": "price high to low", "option": "hilo", "direction": "desc" }
+]

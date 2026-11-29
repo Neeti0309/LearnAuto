@@ -3,7 +3,10 @@
     "argv": [
       "C:\\Program Files\\nodejs\\node.exe",
       "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\node_modules\\@playwright\\test\\cli.js",
-      "test"
+      "test",
+      "--grep",
+      "@sorting",
+      "--headed"
     ],
     "configFile": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\playwright.config.js",
     "rootDir": "C:/Users/Neeti Mishra/Neeti/Udmey Trainings/JsPlaywright/scripts/LearnAuto/tests",
@@ -17,7 +20,7 @@
     "grepInvert": null,
     "maxFailures": 0,
     "metadata": {
-      "actualWorkers": 6
+      "actualWorkers": 2
     },
     "preserveOutput": "always",
     "projects": [
@@ -26,7 +29,7 @@
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 6
+          "actualWorkers": 2
         },
         "id": "chromium",
         "name": "chromium",
@@ -68,272 +71,24 @@
   },
   "suites": [
     {
-      "title": "cartPage.spec.js",
-      "file": "cartPage.spec.js",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "cart page test",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 7619,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-11-24T23:18:36.748Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "3de0469e9e5423042738-8d0feaf2b80ca7cee713",
-          "file": "cartPage.spec.js",
-          "line": 9,
-          "column": 5
-        }
-      ]
-    },
-    {
-      "title": "checkoutCompletePage.spec.js",
-      "file": "checkoutCompletePage.spec.js",
+      "title": "sorting.spec.js",
+      "file": "sorting.spec.js",
       "column": 0,
       "line": 0,
       "specs": [],
       "suites": [
         {
-          "title": "Checkout Complete Page",
-          "file": "checkoutCompletePage.spec.js",
-          "line": 6,
-          "column": 6,
-          "specs": [
-            {
-              "title": "Verify Checkout Complete Page Elements",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 1,
-                      "parallelIndex": 1,
-                      "status": "passed",
-                      "duration": 7933,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-24T23:18:36.765Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "582b53985932d1641d49-c330bf0d2e780196087d",
-              "file": "checkoutCompletePage.spec.js",
-              "line": 19,
-              "column": 9
-            },
-            {
-              "title": "Verify Back to Home Button",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 2,
-                      "parallelIndex": 2,
-                      "status": "passed",
-                      "duration": 8048,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-24T23:18:36.763Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "582b53985932d1641d49-ef099b1c2873024822be",
-              "file": "checkoutCompletePage.spec.js",
-              "line": 25,
-              "column": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "checkOutStepOnePage.spec.js",
-      "file": "checkOutStepOnePage.spec.js",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "Checkout Step One Page",
-          "file": "checkOutStepOnePage.spec.js",
+          "title": "Sorting Test",
+          "file": "sorting.spec.js",
           "line": 5,
           "column": 6,
           "specs": [
             {
-              "title": "Checkout info - valid checkout information @smoke",
+              "title": "Sorting - price low to high @sorting",
               "ok": true,
               "tags": [
-                "smoke"
+                "sorting"
               ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 3,
-                      "parallelIndex": 3,
-                      "status": "passed",
-                      "duration": 7824,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-24T23:18:36.724Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "ae71d702c7859f8e2c31-9bcaa6e2c377cd046646",
-              "file": "checkOutStepOnePage.spec.js",
-              "line": 18,
-              "column": 13
-            },
-            {
-              "title": "Checkout info - invalid checkout information @negative",
-              "ok": true,
-              "tags": [
-                "negative"
-              ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 4,
-                      "parallelIndex": 4,
-                      "status": "passed",
-                      "duration": 8027,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-24T23:18:36.762Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "ae71d702c7859f8e2c31-292770536d66a0f71598",
-              "file": "checkOutStepOnePage.spec.js",
-              "line": 18,
-              "column": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "checkoutStepTwoPage.spec.js",
-      "file": "checkoutStepTwoPage.spec.js",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "Checkout Step Two Page",
-          "file": "checkoutStepTwoPage.spec.js",
-          "line": 7,
-          "column": 6,
-          "specs": [
-            {
-              "title": "Verify Checkout Step Two Page Elements",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 5,
-                      "parallelIndex": 5,
-                      "status": "passed",
-                      "duration": 7858,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-24T23:18:36.779Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "ff536679c61f1505b38e-cc22db71bc7d04494c0e",
-              "file": "checkoutStepTwoPage.spec.js",
-              "line": 20,
-              "column": 9
-            },
-            {
-              "title": "Verify Checkout Step Two Page Total Calculation",
-              "ok": true,
-              "tags": [],
               "tests": [
                 {
                   "timeout": 30000,
@@ -346,12 +101,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2729,
+                      "duration": 2816,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T23:18:46.253Z",
+                      "startTime": "2026-11-29T22:45:21.955Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -359,100 +114,17 @@
                   "status": "expected"
                 }
               ],
-              "id": "ff536679c61f1505b38e-8dcc3f56ffa84a92a83d",
-              "file": "checkoutStepTwoPage.spec.js",
-              "line": 29,
-              "column": 9
+              "id": "d87aba646d1bbbd0a6f2-9a641eec80f58f0dd059",
+              "file": "sorting.spec.js",
+              "line": 14,
+              "column": 13
             },
             {
-              "title": "Verify Finish navigate to checkout complete page",
+              "title": "Sorting - price high to low @sorting",
               "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 3,
-                      "parallelIndex": 3,
-                      "status": "passed",
-                      "duration": 2648,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-24T23:18:46.365Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
+              "tags": [
+                "sorting"
               ],
-              "id": "ff536679c61f1505b38e-929548584cee8536996f",
-              "file": "checkoutStepTwoPage.spec.js",
-              "line": 51,
-              "column": 9
-            },
-            {
-              "title": "Verify cancel goes back to the inventory page",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 5,
-                      "parallelIndex": 5,
-                      "status": "passed",
-                      "duration": 2468,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-24T23:18:46.391Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "ff536679c61f1505b38e-d4fd8d11136e61b77cce",
-              "file": "checkoutStepTwoPage.spec.js",
-              "line": 56,
-              "column": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "endToEnd.spec.js",
-      "file": "endToEnd.spec.js",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "End to End Test",
-          "file": "endToEnd.spec.js",
-          "line": 6,
-          "column": 6,
-          "specs": [
-            {
-              "title": "Verify End to End Checkout Process",
-              "ok": true,
-              "tags": [],
               "tests": [
                 {
                   "timeout": 30000,
@@ -465,12 +137,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 2656,
+                      "duration": 2758,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T23:18:46.513Z",
+                      "startTime": "2026-11-29T22:45:21.962Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -478,140 +150,9 @@
                   "status": "expected"
                 }
               ],
-              "id": "437393d2bca21d1ca23e-a717ac41a5ac378f6e76",
-              "file": "endToEnd.spec.js",
-              "line": 7,
-              "column": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "homePage.spec.js",
-      "file": "homePage.spec.js",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "homepage test",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 4,
-                  "parallelIndex": 4,
-                  "status": "passed",
-                  "duration": 3019,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-11-24T23:18:46.554Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "3c9385727add35d67401-e61bb4f60cd322dad5d4",
-          "file": "homePage.spec.js",
-          "line": 8,
-          "column": 5
-        }
-      ]
-    },
-    {
-      "title": "loginDataDriven.spec.js",
-      "file": "loginDataDriven.spec.js",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "Login Data Driven Tests",
-          "file": "loginDataDriven.spec.js",
-          "line": 4,
-          "column": 6,
-          "specs": [
-            {
-              "title": "Login test - valid login @smoke",
-              "ok": true,
-              "tags": [
-                "smoke"
-              ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 2,
-                      "parallelIndex": 2,
-                      "status": "passed",
-                      "duration": 2444,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-24T23:18:46.636Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "14bbad2a016e03b3c106-bb2b674f898f275aa5bc",
-              "file": "loginDataDriven.spec.js",
-              "line": 12,
-              "column": 13
-            },
-            {
-              "title": "Login test - locked out user @negative",
-              "ok": true,
-              "tags": [
-                "negative"
-              ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 5,
-                      "parallelIndex": 5,
-                      "status": "passed",
-                      "duration": 1402,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-24T23:18:48.904Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "14bbad2a016e03b3c106-7f9b204581a9c4103086",
-              "file": "loginDataDriven.spec.js",
-              "line": 12,
+              "id": "d87aba646d1bbbd0a6f2-8eb06cf7221676231b1a",
+              "file": "sorting.spec.js",
+              "line": 14,
               "column": 13
             }
           ]
@@ -621,9 +162,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-24T23:18:35.437Z",
-    "duration": 15011.238,
-    "expected": 13,
+    "startTime": "2026-11-29T22:45:20.899Z",
+    "duration": 5273.788,
+    "expected": 2,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

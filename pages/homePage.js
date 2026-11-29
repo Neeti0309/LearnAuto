@@ -3,9 +3,15 @@ export class HomePage {
     constructor(page) { //Constructor → defines/stores the page locators.
         this.page = page; //page is the parameter/ variable
         this.inventoryContainer = page.locator('.inventory_container'); //inventoryContainer is the element/label on the web page
+        this.productSortContainer = page.locator('.product_sort_container'); //productSortContainer is the element/label on the web page
+        this.itemPrice = page.locator('[data-test="inventory-item-price"]'); //sortPrices is the element/label on the web page
         this.cartLink = page.locator('.shopping_cart_link'); //cartLink is the element/label on the web page
         this.addBackpackToCart= page.locator('[data-test="add-to-cart-sauce-labs-backpack"]'); //addBackpackToCart is the element/label on the web page
         this.addBikeLightToCart= page.locator('[data-test="add-to-cart-sauce-labs-bike-light"]'); //addBikeLightToCart is the element/label on the web page
+    }
+
+    async sortProducts(sortOption) { //sortOption is the parameter/ variable
+        await this.productSortContainer.selectOption(sortOption); //productSortContainer is the element/label on the web page
     }
 
     async openCart() {      //click on the cart link to open the cart page
