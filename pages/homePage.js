@@ -8,6 +8,8 @@ export class HomePage {
         this.cartLink = page.locator('.shopping_cart_link'); //cartLink is the element/label on the web page
         this.addBackpackToCart= page.locator('[data-test="add-to-cart-sauce-labs-backpack"]'); //addBackpackToCart is the element/label on the web page
         this.addBikeLightToCart= page.locator('[data-test="add-to-cart-sauce-labs-bike-light"]'); //addBikeLightToCart is the element/label on the web page
+        this.openMenuButton = page.locator('#react-burger-menu-btn'); //openMenuButton is the element/label on the web page
+        this.logoutLink = page.locator('[data-test="logout-sidebar-link"]'); //logoutLink is the element/label on the web page
     }
 
     async sortProducts(sortOption) { //sortOption is the parameter/ variable
@@ -24,5 +26,10 @@ export class HomePage {
 
     async addBikeLightToCart_() {
         await this.addBikeLightToCart.click();
+    }
+
+    async logout() { //click on the logout link to log out of the application
+        await this.openMenuButton.click(); //openMenuButton is the element/label on the web page
+        await this.logoutLink.click(); //logoutLink is the element/label on the web page
     }
 }

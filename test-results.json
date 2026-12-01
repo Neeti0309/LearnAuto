@@ -5,7 +5,7 @@
       "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\node_modules\\@playwright\\test\\cli.js",
       "test",
       "--grep",
-      "@sorting",
+      "@logout",
       "--headed"
     ],
     "configFile": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\playwright.config.js",
@@ -20,7 +20,7 @@
     "grepInvert": null,
     "maxFailures": 0,
     "metadata": {
-      "actualWorkers": 2
+      "actualWorkers": 1
     },
     "preserveOutput": "always",
     "projects": [
@@ -29,7 +29,7 @@
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 1
         },
         "id": "chromium",
         "name": "chromium",
@@ -71,23 +71,23 @@
   },
   "suites": [
     {
-      "title": "sorting.spec.js",
-      "file": "sorting.spec.js",
+      "title": "logout.spec.js",
+      "file": "logout.spec.js",
       "column": 0,
       "line": 0,
       "specs": [],
       "suites": [
         {
-          "title": "Sorting Test",
-          "file": "sorting.spec.js",
-          "line": 5,
+          "title": "Logout Test",
+          "file": "logout.spec.js",
+          "line": 4,
           "column": 6,
           "specs": [
             {
-              "title": "Sorting - price low to high @sorting",
+              "title": "Verify after Logout return login page @logout",
               "ok": true,
               "tags": [
-                "sorting"
+                "logout"
               ],
               "tests": [
                 {
@@ -101,12 +101,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2816,
+                      "duration": 3876,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-29T22:45:21.955Z",
+                      "startTime": "2026-12-01T03:20:02.553Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -114,46 +114,10 @@
                   "status": "expected"
                 }
               ],
-              "id": "d87aba646d1bbbd0a6f2-9a641eec80f58f0dd059",
-              "file": "sorting.spec.js",
-              "line": 14,
-              "column": 13
-            },
-            {
-              "title": "Sorting - price high to low @sorting",
-              "ok": true,
-              "tags": [
-                "sorting"
-              ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 1,
-                      "parallelIndex": 1,
-                      "status": "passed",
-                      "duration": 2758,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-29T22:45:21.962Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "d87aba646d1bbbd0a6f2-8eb06cf7221676231b1a",
-              "file": "sorting.spec.js",
-              "line": 14,
-              "column": 13
+              "id": "b7773ae6a53e211c23cf-1e6b5c54c0979d55cfb7",
+              "file": "logout.spec.js",
+              "line": 11,
+              "column": 9
             }
           ]
         }
@@ -162,9 +126,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-29T22:45:20.899Z",
-    "duration": 5273.788,
-    "expected": 2,
+    "startTime": "2026-12-01T03:20:01.331Z",
+    "duration": 7616.411,
+    "expected": 1,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
