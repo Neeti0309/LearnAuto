@@ -4,8 +4,7 @@
       "C:\\Program Files\\nodejs\\node.exe",
       "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\node_modules\\@playwright\\test\\cli.js",
       "test",
-      "--grep",
-      "@logout",
+      "tests/loginDataDriven.spec.js",
       "--headed"
     ],
     "configFile": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\playwright.config.js",
@@ -20,7 +19,7 @@
     "grepInvert": null,
     "maxFailures": 0,
     "metadata": {
-      "actualWorkers": 1
+      "actualWorkers": 4
     },
     "preserveOutput": "always",
     "projects": [
@@ -29,7 +28,7 @@
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 1
+          "actualWorkers": 4
         },
         "id": "chromium",
         "name": "chromium",
@@ -71,23 +70,23 @@
   },
   "suites": [
     {
-      "title": "logout.spec.js",
-      "file": "logout.spec.js",
+      "title": "loginDataDriven.spec.js",
+      "file": "loginDataDriven.spec.js",
       "column": 0,
       "line": 0,
       "specs": [],
       "suites": [
         {
-          "title": "Logout Test",
-          "file": "logout.spec.js",
+          "title": "Login Data Driven Tests",
+          "file": "loginDataDriven.spec.js",
           "line": 4,
           "column": 6,
           "specs": [
             {
-              "title": "Verify after Logout return login page @logout",
+              "title": "Login test - valid login @smoke",
               "ok": true,
               "tags": [
-                "logout"
+                "smoke"
               ],
               "tests": [
                 {
@@ -101,12 +100,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3876,
+                      "duration": 4079,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-01T03:20:02.553Z",
+                      "startTime": "2026-12-02T00:41:05.574Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -114,10 +113,118 @@
                   "status": "expected"
                 }
               ],
-              "id": "b7773ae6a53e211c23cf-1e6b5c54c0979d55cfb7",
-              "file": "logout.spec.js",
-              "line": 11,
-              "column": 9
+              "id": "14bbad2a016e03b3c106-bb2b674f898f275aa5bc",
+              "file": "loginDataDriven.spec.js",
+              "line": 12,
+              "column": 13
+            },
+            {
+              "title": "Login test - locked out user @negative",
+              "ok": true,
+              "tags": [
+                "negative"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 3375,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T00:41:05.574Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "14bbad2a016e03b3c106-7f9b204581a9c4103086",
+              "file": "loginDataDriven.spec.js",
+              "line": 12,
+              "column": 13
+            },
+            {
+              "title": "Login test - problem user @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 4458,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T00:41:05.592Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "14bbad2a016e03b3c106-a2fe538d1226be0b211c",
+              "file": "loginDataDriven.spec.js",
+              "line": 12,
+              "column": 13
+            },
+            {
+              "title": "Login test - performance glitch user @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 9426,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T00:41:05.603Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "14bbad2a016e03b3c106-78e503f7402045e717b8",
+              "file": "loginDataDriven.spec.js",
+              "line": 12,
+              "column": 13
             }
           ]
         }
@@ -126,9 +233,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-01T03:20:01.331Z",
-    "duration": 7616.411,
-    "expected": 1,
+    "startTime": "2026-12-02T00:41:04.520Z",
+    "duration": 11735.733,
+    "expected": 4,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

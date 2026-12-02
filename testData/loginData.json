@@ -12,5 +12,19 @@
         "password": "secret_sauce",
         "expected": "locked",
         "tag": "@negative"
-    }
+    },
+    {
+        "scenario": "problem user",
+        "username": "problem_user",
+        "password": "secret_sauce",
+        "expected": "success",
+        "tag": "@regression"
+    },
+    {
+        "scenario": "performance glitch user",
+        "username": "performance_glitch_user",
+        "password": "secret_sauce",
+        "expected": "success",
+        "tag": "@regression"
+    }   
 ]
