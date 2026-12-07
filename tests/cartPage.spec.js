@@ -11,7 +11,6 @@ test('cart page test', async ({ homePage, cartPage }) => {   //test to verify th
     await homePage.addBackpackToCart.click();   //click on the "Add to Cart" button for the backpack item
     await homePage.addBikeLightToCart.click();    //click on the "Add to Cart" button for the bike light item
     await homePage.openCart();  //click on the cart link to open the cart page
-    //await cartPage.page.waitForTimeout(1000);
     await expect(cartPage.page).toHaveURL(/.*\/cart\.html/);    //verify that the cart page URL is correct
     await expect(cartPage.cartContainer).toBeVisible();         //verify that the cart container is visible on the cart page
     await expect(cartPage.cartquantity).toHaveCount(2);        //verify that the item quantity in the cart is correct

@@ -3,9 +3,7 @@
     "argv": [
       "C:\\Program Files\\nodejs\\node.exe",
       "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\node_modules\\@playwright\\test\\cli.js",
-      "test",
-      "tests/problemUser.spec.js",
-      "--headed"
+      "test"
     ],
     "configFile": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\playwright.config.js",
     "rootDir": "C:/Users/Neeti Mishra/Neeti/Udmey Trainings/JsPlaywright/scripts/LearnAuto/tests",
@@ -19,7 +17,7 @@
     "grepInvert": null,
     "maxFailures": 0,
     "metadata": {
-      "actualWorkers": 2
+      "actualWorkers": 6
     },
     "preserveOutput": "always",
     "projects": [
@@ -28,7 +26,7 @@
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 6
         },
         "id": "chromium",
         "name": "chromium",
@@ -70,191 +68,1051 @@
   },
   "suites": [
     {
-      "title": "problemUser.spec.js",
-      "file": "problemUser.spec.js",
+      "title": "cartPage.spec.js",
+      "file": "cartPage.spec.js",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "problem user sorting should work @regression",
+          "title": "cart page test",
           "ok": true,
-          "tags": [
-            "regression"
-          ],
+          "tags": [],
           "tests": [
             {
               "timeout": 30000,
-              "annotations": [
-                {
-                  "type": "fail",
-                  "description": "This test is expected to fail because the problem user has a known issue with sorting functionality.",
-                  "location": {
-                    "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
-                    "line": 6,
-                    "column": 14
-                  }
-                }
-              ],
-              "expectedStatus": "failed",
+              "annotations": [],
+              "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
               "results": [
                 {
                   "workerIndex": 0,
                   "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 6044,
-                  "error": {
-                    "message": "Error: `expect.poll()` accepts only function as a first argument",
-                    "stack": "Error: `expect.poll()` accepts only function as a first argument\n    at C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js:21:84",
-                    "location": {
-                      "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
-                      "column": 84,
-                      "line": 21
-                    },
-                    "snippet": "\u001b[0m \u001b[90m 19 |\u001b[39m             \u001b[36mconst\u001b[39m sortedPrices \u001b[33m=\u001b[39m [\u001b[33m...\u001b[39mpriceValues]\u001b[33m.\u001b[39msort((a\u001b[33m,\u001b[39m b) \u001b[33m=>\u001b[39m a \u001b[33m-\u001b[39m b)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m             \u001b[36mreturn\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(priceValues) \u001b[33m===\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(sortedPrices)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m         }\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m5000\u001b[39m\u001b[33m,\u001b[39m message\u001b[33m:\u001b[39m \u001b[32m'Prices are not sorted in ascending order'\u001b[39m })\u001b[33m.\u001b[39mtoBe (\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m     test(\u001b[32m'checkout typing text fileds should work @regression'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ loginPage\u001b[33m,\u001b[39m homePage\u001b[33m,\u001b[39m cartPage\u001b[33m,\u001b[39m checkoutStepOnePage }) \u001b[33m=>\u001b[39m {\u001b[0m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
-                        "column": 84,
-                        "line": 21
-                      },
-                      "message": "Error: `expect.poll()` accepts only function as a first argument\n\n\u001b[0m \u001b[90m 19 |\u001b[39m             \u001b[36mconst\u001b[39m sortedPrices \u001b[33m=\u001b[39m [\u001b[33m...\u001b[39mpriceValues]\u001b[33m.\u001b[39msort((a\u001b[33m,\u001b[39m b) \u001b[33m=>\u001b[39m a \u001b[33m-\u001b[39m b)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m             \u001b[36mreturn\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(priceValues) \u001b[33m===\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(sortedPrices)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m         }\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m5000\u001b[39m\u001b[33m,\u001b[39m message\u001b[33m:\u001b[39m \u001b[32m'Prices are not sorted in ascending order'\u001b[39m })\u001b[33m.\u001b[39mtoBe (\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m     test(\u001b[32m'checkout typing text fileds should work @regression'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ loginPage\u001b[33m,\u001b[39m homePage\u001b[33m,\u001b[39m cartPage\u001b[33m,\u001b[39m checkoutStepOnePage }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js:21:84\u001b[22m"
-                    }
-                  ],
+                  "status": "passed",
+                  "duration": 7573,
+                  "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-06T22:26:10.604Z",
+                  "startTime": "2026-12-07T00:59:57.080Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3de0469e9e5423042738-8d0feaf2b80ca7cee713",
+          "file": "cartPage.spec.js",
+          "line": 9,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "checkoutCompletePage.spec.js",
+      "file": "checkoutCompletePage.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Checkout Complete Page",
+          "file": "checkoutCompletePage.spec.js",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Verify Checkout Complete Page Elements",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7938,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T00:59:57.078Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "582b53985932d1641d49-c330bf0d2e780196087d",
+              "file": "checkoutCompletePage.spec.js",
+              "line": 19,
+              "column": 9
+            },
+            {
+              "title": "Verify Back to Home Button",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 7758,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T00:59:57.017Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "582b53985932d1641d49-ef099b1c2873024822be",
+              "file": "checkoutCompletePage.spec.js",
+              "line": 25,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "checkOutStepOnePage.spec.js",
+      "file": "checkOutStepOnePage.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Checkout Step One Page",
+          "file": "checkOutStepOnePage.spec.js",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Checkout info - valid checkout information @smoke",
+              "ok": true,
+              "tags": [
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 7763,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T00:59:57.031Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ae71d702c7859f8e2c31-9bcaa6e2c377cd046646",
+              "file": "checkOutStepOnePage.spec.js",
+              "line": 18,
+              "column": 13
+            },
+            {
+              "title": "Checkout info - invalid checkout information @negative",
+              "ok": true,
+              "tags": [
+                "negative"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 7670,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T00:59:57.098Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ae71d702c7859f8e2c31-292770536d66a0f71598",
+              "file": "checkOutStepOnePage.spec.js",
+              "line": 18,
+              "column": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "checkoutStepTwoPage.spec.js",
+      "file": "checkoutStepTwoPage.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Checkout Step Two Page",
+          "file": "checkoutStepTwoPage.spec.js",
+          "line": 7,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Verify Checkout Step Two Page Elements",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 7497,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T00:59:57.166Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff536679c61f1505b38e-cc22db71bc7d04494c0e",
+              "file": "checkoutStepTwoPage.spec.js",
+              "line": 20,
+              "column": 9
+            },
+            {
+              "title": "Verify Checkout Step Two Page Total Calculation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2782,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:07.150Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff536679c61f1505b38e-8dcc3f56ffa84a92a83d",
+              "file": "checkoutStepTwoPage.spec.js",
+              "line": 29,
+              "column": 9
+            },
+            {
+              "title": "Verify Finish navigate to checkout complete page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 2691,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:07.199Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff536679c61f1505b38e-929548584cee8536996f",
+              "file": "checkoutStepTwoPage.spec.js",
+              "line": 51,
+              "column": 9
+            },
+            {
+              "title": "Verify cancel goes back to the inventory page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 2568,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:07.252Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff536679c61f1505b38e-d4fd8d11136e61b77cce",
+              "file": "checkoutStepTwoPage.spec.js",
+              "line": 56,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "endToEnd.spec.js",
+      "file": "endToEnd.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "End to End Test",
+          "file": "endToEnd.spec.js",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Verify End to End Checkout Process",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 3119,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:07.302Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "437393d2bca21d1ca23e-a717ac41a5ac378f6e76",
+              "file": "endToEnd.spec.js",
+              "line": 7,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "homePage.spec.js",
+      "file": "homePage.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "homepage test",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 2631,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T01:00:07.305Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3c9385727add35d67401-e61bb4f60cd322dad5d4",
+          "file": "homePage.spec.js",
+          "line": 8,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "loginDataDriven.spec.js",
+      "file": "loginDataDriven.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login Data Driven Tests",
+          "file": "loginDataDriven.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Login test - valid login @smoke",
+              "ok": true,
+              "tags": [
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 2256,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:07.598Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "14bbad2a016e03b3c106-bb2b674f898f275aa5bc",
+              "file": "loginDataDriven.spec.js",
+              "line": 12,
+              "column": 13
+            },
+            {
+              "title": "Login test - locked out user @negative",
+              "ok": true,
+              "tags": [
+                "negative"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 2128,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:09.871Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "14bbad2a016e03b3c106-7f9b204581a9c4103086",
+              "file": "loginDataDriven.spec.js",
+              "line": 12,
+              "column": 13
+            },
+            {
+              "title": "Login test - problem user @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 1792,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:09.887Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "14bbad2a016e03b3c106-a2fe538d1226be0b211c",
+              "file": "loginDataDriven.spec.js",
+              "line": 12,
+              "column": 13
+            },
+            {
+              "title": "Login test - performance glitch user @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 6832,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:09.969Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "14bbad2a016e03b3c106-78e503f7402045e717b8",
+              "file": "loginDataDriven.spec.js",
+              "line": 12,
+              "column": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "logout.spec.js",
+      "file": "logout.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Logout Test",
+          "file": "logout.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Verify after Logout return login page @logout",
+              "ok": true,
+              "tags": [
+                "logout"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2071,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:09.980Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b7773ae6a53e211c23cf-1e6b5c54c0979d55cfb7",
+              "file": "logout.spec.js",
+              "line": 11,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "problemUser.spec.js",
+      "file": "problemUser.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Problem user",
+          "file": "problemUser.spec.js",
+          "line": 5,
+          "column": 10,
+          "specs": [
+            {
+              "title": "problem user sorting should work @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
                   "annotations": [
                     {
                       "type": "fail",
                       "description": "This test is expected to fail because the problem user has a known issue with sorting functionality.",
                       "location": {
                         "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
-                        "line": 6,
+                        "line": 16,
                         "column": 14
                       }
                     }
                   ],
-                  "attachments": [
+                  "expectedStatus": "failed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
                     {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\test-results\\problemUser-problem-user-sorting-should-work-regression-chromium\\error-context.md"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
-                    "column": 84,
-                    "line": 21
-                  }
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "ada3e6bbc58adb803c3c-de3611dad71b103c79cf",
-          "file": "problemUser.spec.js",
-          "line": 5,
-          "column": 9
-        },
-        {
-          "title": "checkout typing text fileds should work @regression",
-          "ok": true,
-          "tags": [
-            "regression"
-          ],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [
-                {
-                  "type": "fail",
-                  "description": "This test is expected to fail because the problem user has a known issue with typing in checkout fields.",
-                  "location": {
-                    "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
-                    "line": 25,
-                    "column": 14
-                  }
-                }
-              ],
-              "expectedStatus": "failed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 1,
-                  "parallelIndex": 1,
-                  "status": "failed",
-                  "duration": 11097,
-                  "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('firstName')\nExpected: \u001b[32m\"firstName\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('firstName') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('firstName')\u001b[22m\n\u001b[2m    14 × locator resolved to <input type=\"text\" value=\"Mishra\" id=\"first-name\" name=\"firstName\" autocorrect=\"off\" data-test=\"firstName\" autocapitalize=\"none\" aria-label=\"First Name\" placeholder=\"First Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('firstName')\nExpected: \u001b[32m\"firstName\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('firstName') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('firstName')\u001b[22m\n\u001b[2m    14 × locator resolved to <input type=\"text\" value=\"Mishra\" id=\"first-name\" name=\"firstName\" autocorrect=\"off\" data-test=\"firstName\" autocapitalize=\"none\" aria-label=\"First Name\" placeholder=\"First Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js:36:53",
-                    "location": {
-                      "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
-                      "column": 53,
-                      "line": 36
-                    },
-                    "snippet": "\u001b[0m \u001b[90m 34 |\u001b[39m         \u001b[36mawait\u001b[39m cartPage\u001b[33m.\u001b[39mclickCheckout()\u001b[33m;\u001b[39m\n \u001b[90m 35 |\u001b[39m         \u001b[36mawait\u001b[39m checkoutStepOnePage\u001b[33m.\u001b[39mfillInformation(checkoutData[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mfirstName\u001b[33m,\u001b[39m checkoutData[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mlastName\u001b[33m,\u001b[39m checkoutData[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mpostalCode)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m         \u001b[36mawait\u001b[39m expect(checkoutStepOnePage\u001b[33m.\u001b[39mfirstName)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'firstName'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m         \u001b[36mawait\u001b[39m expect(checkoutStepOnePage\u001b[33m.\u001b[39mlastName)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'lastName'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m         \u001b[36mawait\u001b[39m expect(checkoutStepOnePage\u001b[33m.\u001b[39mpostalCode)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'postalCode'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m         \u001b[36mawait\u001b[39m checkoutStepOnePage\u001b[33m.\u001b[39mclickContinue()\u001b[33m;\u001b[39m\u001b[0m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
-                        "column": 53,
-                        "line": 36
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 2332,
+                      "error": {
+                        "message": "Error: `expect.poll()` accepts only function as a first argument",
+                        "stack": "Error: `expect.poll()` accepts only function as a first argument\n    at C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js:31:84",
+                        "location": {
+                          "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
+                          "column": 84,
+                          "line": 31
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 29 |\u001b[39m             \u001b[36mconst\u001b[39m sortedPrices \u001b[33m=\u001b[39m [\u001b[33m...\u001b[39mpriceValues]\u001b[33m.\u001b[39msort((a\u001b[33m,\u001b[39m b) \u001b[33m=>\u001b[39m a \u001b[33m-\u001b[39m b)\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m             \u001b[36mreturn\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(priceValues) \u001b[33m===\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(sortedPrices)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m         }\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m5000\u001b[39m\u001b[33m,\u001b[39m message\u001b[33m:\u001b[39m \u001b[32m'Prices are not sorted in ascending order'\u001b[39m })\u001b[33m.\u001b[39mtoBe (\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m\n \u001b[90m 34 |\u001b[39m     test(\u001b[32m'checkout typing text fileds should work @regression'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ loginPage\u001b[33m,\u001b[39m homePage\u001b[33m,\u001b[39m cartPage\u001b[33m,\u001b[39m checkoutStepOnePage }) \u001b[33m=>\u001b[39m {\u001b[0m"
                       },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('firstName')\nExpected: \u001b[32m\"firstName\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('firstName') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('firstName')\u001b[22m\n\u001b[2m    14 × locator resolved to <input type=\"text\" value=\"Mishra\" id=\"first-name\" name=\"firstName\" autocorrect=\"off\" data-test=\"firstName\" autocapitalize=\"none\" aria-label=\"First Name\" placeholder=\"First Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 34 |\u001b[39m         \u001b[36mawait\u001b[39m cartPage\u001b[33m.\u001b[39mclickCheckout()\u001b[33m;\u001b[39m\n \u001b[90m 35 |\u001b[39m         \u001b[36mawait\u001b[39m checkoutStepOnePage\u001b[33m.\u001b[39mfillInformation(checkoutData[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mfirstName\u001b[33m,\u001b[39m checkoutData[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mlastName\u001b[33m,\u001b[39m checkoutData[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mpostalCode)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m         \u001b[36mawait\u001b[39m expect(checkoutStepOnePage\u001b[33m.\u001b[39mfirstName)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'firstName'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m         \u001b[36mawait\u001b[39m expect(checkoutStepOnePage\u001b[33m.\u001b[39mlastName)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'lastName'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m         \u001b[36mawait\u001b[39m expect(checkoutStepOnePage\u001b[33m.\u001b[39mpostalCode)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'postalCode'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m         \u001b[36mawait\u001b[39m checkoutStepOnePage\u001b[33m.\u001b[39mclickContinue()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js:36:53\u001b[22m"
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
+                            "column": 84,
+                            "line": 31
+                          },
+                          "message": "Error: `expect.poll()` accepts only function as a first argument\n\n\u001b[0m \u001b[90m 29 |\u001b[39m             \u001b[36mconst\u001b[39m sortedPrices \u001b[33m=\u001b[39m [\u001b[33m...\u001b[39mpriceValues]\u001b[33m.\u001b[39msort((a\u001b[33m,\u001b[39m b) \u001b[33m=>\u001b[39m a \u001b[33m-\u001b[39m b)\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m             \u001b[36mreturn\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(priceValues) \u001b[33m===\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(sortedPrices)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m         }\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m5000\u001b[39m\u001b[33m,\u001b[39m message\u001b[33m:\u001b[39m \u001b[32m'Prices are not sorted in ascending order'\u001b[39m })\u001b[33m.\u001b[39mtoBe (\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m\n \u001b[90m 34 |\u001b[39m     test(\u001b[32m'checkout typing text fileds should work @regression'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ loginPage\u001b[33m,\u001b[39m homePage\u001b[33m,\u001b[39m cartPage\u001b[33m,\u001b[39m checkoutStepOnePage }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js:31:84\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:10.009Z",
+                      "annotations": [
+                        {
+                          "type": "fail",
+                          "description": "This test is expected to fail because the problem user has a known issue with sorting functionality.",
+                          "location": {
+                            "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
+                            "line": 16,
+                            "column": 14
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\test-results\\problemUser-Problem-user-p-32652-ting-should-work-regression-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
+                        "column": 84,
+                        "line": 31
+                      }
                     }
                   ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-06T22:26:10.605Z",
+                  "status": "expected"
+                }
+              ],
+              "id": "ada3e6bbc58adb803c3c-c4af1e948fc2cfb809a4",
+              "file": "problemUser.spec.js",
+              "line": 15,
+              "column": 9
+            },
+            {
+              "title": "checkout typing text fileds should work @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
                   "annotations": [
                     {
                       "type": "fail",
                       "description": "This test is expected to fail because the problem user has a known issue with typing in checkout fields.",
                       "location": {
                         "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
-                        "line": 25,
+                        "line": 35,
                         "column": 14
                       }
                     }
                   ],
-                  "attachments": [
+                  "expectedStatus": "failed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
                     {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\test-results\\problemUser-checkout-typin-12cd9-leds-should-work-regression-chromium\\error-context.md"
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 7012,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('firstName')\nExpected: \u001b[32m\"firstName\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('firstName') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('firstName')\u001b[22m\n\u001b[2m    14 × locator resolved to <input type=\"text\" value=\"Mishra\" id=\"first-name\" name=\"firstName\" autocorrect=\"off\" data-test=\"firstName\" autocapitalize=\"none\" aria-label=\"First Name\" placeholder=\"First Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('firstName')\nExpected: \u001b[32m\"firstName\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('firstName') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('firstName')\u001b[22m\n\u001b[2m    14 × locator resolved to <input type=\"text\" value=\"Mishra\" id=\"first-name\" name=\"firstName\" autocorrect=\"off\" data-test=\"firstName\" autocapitalize=\"none\" aria-label=\"First Name\" placeholder=\"First Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js:46:53",
+                        "location": {
+                          "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
+                          "column": 53,
+                          "line": 46
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 44 |\u001b[39m         \u001b[36mawait\u001b[39m cartPage\u001b[33m.\u001b[39mclickCheckout()\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m         \u001b[36mawait\u001b[39m checkoutStepOnePage\u001b[33m.\u001b[39mfillInformation(checkoutData[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mfirstName\u001b[33m,\u001b[39m checkoutData[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mlastName\u001b[33m,\u001b[39m checkoutData[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mpostalCode)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 46 |\u001b[39m         \u001b[36mawait\u001b[39m expect(checkoutStepOnePage\u001b[33m.\u001b[39mfirstName)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'firstName'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 47 |\u001b[39m         \u001b[36mawait\u001b[39m expect(checkoutStepOnePage\u001b[33m.\u001b[39mlastName)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'lastName'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m         \u001b[36mawait\u001b[39m expect(checkoutStepOnePage\u001b[33m.\u001b[39mpostalCode)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'postalCode'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 49 |\u001b[39m         \u001b[36mawait\u001b[39m checkoutStepOnePage\u001b[33m.\u001b[39mclickContinue()\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
+                            "column": 53,
+                            "line": 46
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('firstName')\nExpected: \u001b[32m\"firstName\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('firstName') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('firstName')\u001b[22m\n\u001b[2m    14 × locator resolved to <input type=\"text\" value=\"Mishra\" id=\"first-name\" name=\"firstName\" autocorrect=\"off\" data-test=\"firstName\" autocapitalize=\"none\" aria-label=\"First Name\" placeholder=\"First Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 44 |\u001b[39m         \u001b[36mawait\u001b[39m cartPage\u001b[33m.\u001b[39mclickCheckout()\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m         \u001b[36mawait\u001b[39m checkoutStepOnePage\u001b[33m.\u001b[39mfillInformation(checkoutData[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mfirstName\u001b[33m,\u001b[39m checkoutData[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mlastName\u001b[33m,\u001b[39m checkoutData[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mpostalCode)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 46 |\u001b[39m         \u001b[36mawait\u001b[39m expect(checkoutStepOnePage\u001b[33m.\u001b[39mfirstName)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'firstName'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 47 |\u001b[39m         \u001b[36mawait\u001b[39m expect(checkoutStepOnePage\u001b[33m.\u001b[39mlastName)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'lastName'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m         \u001b[36mawait\u001b[39m expect(checkoutStepOnePage\u001b[33m.\u001b[39mpostalCode)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'postalCode'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 49 |\u001b[39m         \u001b[36mawait\u001b[39m checkoutStepOnePage\u001b[33m.\u001b[39mclickContinue()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js:46:53\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:10.466Z",
+                      "annotations": [
+                        {
+                          "type": "fail",
+                          "description": "This test is expected to fail because the problem user has a known issue with typing in checkout fields.",
+                          "location": {
+                            "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
+                            "line": 35,
+                            "column": 14
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\test-results\\problemUser-Problem-user-c-15ceb-leds-should-work-regression-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
+                        "column": 53,
+                        "line": 46
+                      }
                     }
                   ],
-                  "errorLocation": {
-                    "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
-                    "column": 53,
-                    "line": 36
-                  }
+                  "status": "expected"
                 }
               ],
-              "status": "expected"
+              "id": "ada3e6bbc58adb803c3c-5af324a75620706dccca",
+              "file": "problemUser.spec.js",
+              "line": 34,
+              "column": 9
+            },
+            {
+              "title": "remove from cart should work @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "This test is expected to fail because the problem user has a known issue with removing items from the cart.",
+                      "location": {
+                        "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
+                        "line": 53,
+                        "column": 14
+                      }
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 6918,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.shopping_cart_link')\nExpected: hidden\nReceived: visible\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('.shopping_cart_link') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.shopping_cart_link')\u001b[22m\n\u001b[2m    14 × locator resolved to <a role=\"button\" class=\"shopping_cart_link\" aria-label=\"Cart, 1 items\" data-test=\"shopping-cart-link\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.shopping_cart_link')\nExpected: hidden\nReceived: visible\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('.shopping_cart_link') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.shopping_cart_link')\u001b[22m\n\u001b[2m    14 × locator resolved to <a role=\"button\" class=\"shopping_cart_link\" aria-label=\"Cart, 1 items\" data-test=\"shopping-cart-link\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n\n    at C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js:58:41",
+                        "location": {
+                          "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
+                          "column": 41,
+                          "line": 58
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 56 |\u001b[39m         \u001b[36mawait\u001b[39m expect(homePage\u001b[33m.\u001b[39mcartLink)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 57 |\u001b[39m         \u001b[36mawait\u001b[39m homePage\u001b[33m.\u001b[39mremoveBackpackFromCart\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 58 |\u001b[39m         \u001b[36mawait\u001b[39m expect(homePage\u001b[33m.\u001b[39mcartLink)\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 59 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 60 |\u001b[39m\n \u001b[90m 61 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
+                            "column": 41,
+                            "line": 58
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.shopping_cart_link')\nExpected: hidden\nReceived: visible\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('.shopping_cart_link') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.shopping_cart_link')\u001b[22m\n\u001b[2m    14 × locator resolved to <a role=\"button\" class=\"shopping_cart_link\" aria-label=\"Cart, 1 items\" data-test=\"shopping-cart-link\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 56 |\u001b[39m         \u001b[36mawait\u001b[39m expect(homePage\u001b[33m.\u001b[39mcartLink)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 57 |\u001b[39m         \u001b[36mawait\u001b[39m homePage\u001b[33m.\u001b[39mremoveBackpackFromCart\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 58 |\u001b[39m         \u001b[36mawait\u001b[39m expect(homePage\u001b[33m.\u001b[39mcartLink)\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 59 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 60 |\u001b[39m\n \u001b[90m 61 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js:58:41\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:11.746Z",
+                      "annotations": [
+                        {
+                          "type": "fail",
+                          "description": "This test is expected to fail because the problem user has a known issue with removing items from the cart.",
+                          "location": {
+                            "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
+                            "line": 53,
+                            "column": 14
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\test-results\\problemUser-Problem-user-r-65962-cart-should-work-regression-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Neeti Mishra\\Neeti\\Udmey Trainings\\JsPlaywright\\scripts\\LearnAuto\\tests\\problemUser.spec.js",
+                        "column": 41,
+                        "line": 58
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ada3e6bbc58adb803c3c-e3965bfeb81029b1d909",
+              "file": "problemUser.spec.js",
+              "line": 52,
+              "column": 9
             }
-          ],
-          "id": "ada3e6bbc58adb803c3c-06e7080c475a7fec088f",
-          "file": "problemUser.spec.js",
-          "line": 24,
-          "column": 9
+          ]
+        }
+      ]
+    },
+    {
+      "title": "sorting.spec.js",
+      "file": "sorting.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Sorting Test",
+          "file": "sorting.spec.js",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Sorting - price low to high @sorting",
+              "ok": true,
+              "tags": [
+                "sorting"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 1640,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:12.043Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d87aba646d1bbbd0a6f2-9a641eec80f58f0dd059",
+              "file": "sorting.spec.js",
+              "line": 14,
+              "column": 13
+            },
+            {
+              "title": "Sorting - price high to low @sorting",
+              "ok": true,
+              "tags": [
+                "sorting"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1517,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T01:00:12.110Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d87aba646d1bbbd0a6f2-8eb06cf7221676231b1a",
+              "file": "sorting.spec.js",
+              "line": 14,
+              "column": 13
+            }
+          ]
         }
       ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-06T22:26:09.675Z",
-    "duration": 14197.786,
-    "expected": 2,
+    "startTime": "2026-12-07T00:59:55.642Z",
+    "duration": 23171.989,
+    "expected": 21,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

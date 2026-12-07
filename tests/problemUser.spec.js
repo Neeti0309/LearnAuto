@@ -2,6 +2,16 @@ import { test, expect } from '../fixtures/testFixtures';
 import loginData from '../testData/loginData.json';
 import checkoutData from '../testData/cartFillinformation.json';
 
+    test.describe('Problem user', () => {
+
+        test.beforeEach(async ({ loginPage, homePage }) => {
+        const user = loginData.find(u => u.username === 'problem_user');
+        await loginPage.page.goto('/');
+        await loginPage.login(user.username, user.password);
+        await expect(homePage.inventoryContainer).toBeVisible();
+    });
+    
+
     test('problem user sorting should work @regression', async ({ loginPage, homePage }) => {
         test.fail(true, 'This test is expected to fail because the problem user has a known issue with sorting functionality.');
 
@@ -38,3 +48,14 @@ import checkoutData from '../testData/cartFillinformation.json';
         await expect(checkoutStepOnePage.postalCode).toHaveText('postalCode');
         await checkoutStepOnePage.clickContinue();
     });
+
+    test('remove from cart should work @regression', async ({ loginPage, homePage, cartPage }) => {
+        test.fail(true, 'This test is expected to fail because the problem user has a known issue with removing items from the cart.');
+
+        await homePage.addBackpackToCart.click();
+        await expect(homePage.cartLink).toHaveText('1');
+        await homePage.removeBackpackFromCart.click();
+        await expect(homePage.cartLink).toBeHidden();
+    });
+
+});
